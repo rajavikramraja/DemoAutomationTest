@@ -1,0 +1,73 @@
+1.Register Page
+Validate mandatory field submission (first name, last name, email, phone, password).
+Validate optional field handling (skills dropdown, hobbies checkboxes, languages multi-select).
+Validate form submission with valid data.
+Validate error messages for missing/invalid fields (e.g., phone < 10 digits).
+Validate country dropdown selection.
+Validate file upload (profile picture).
+Validate password & confirm password mismatch.
+Validate successful registration redirection.
+
+2. Web Table
+Validate table loads with default records.
+Validate search/filter functionality.
+Validate sorting (ascending/descending).
+Validate pagination (next/previous).
+Validate adding a new record.
+Validate editing an existing record.
+Validate deleting a record.
+
+3. Alerts
+Validate simple alert text and Accept action.
+Validate confirm alert (Accept vs. Cancel).
+Validate prompt alert (enter text + Accept/Cancel).
+Validate correct message displayed after alert action.
+
+4. Windows
+Validate new tab opens with correct URL.
+Validate new window opens separately.
+Validate multiple windows handling.
+Validate focus returns to parent window after child closes.
+
+5. Frames
+Validate switching to a single frame and interacting with input fields.
+Validate switching to nested frames.
+Validate returning to default content after frame interaction.
+
+6. Widgets
+
+Accordion
+Validate accordion expands and collapses.
+Validate only one section expands at a time.
+
+Autocomplete
+Validate typing shows suggestion list.
+Validate selecting a suggestion from list.
+Validate selecting multiple values.
+
+Datepicker
+Validate selecting a date from calendar.
+Validate navigating months and years.
+Validate manual entry of date.
+
+Slider
+Validate slider movement using mouse drag.
+Validate slider min/max limits.
+
+7. SwitchTo
+Validate switching between alerts, frames, and windows (combined test).
+
+8. Drag & Drop
+Validate dragging element from source to target.
+Validate target accepts dropped element.
+Validate multiple drag-and-drops.
+
+9. Dynamic Elements
+Validate handling of elements that appear/disappear dynamically.
+Validate delayed button click after element appears.
+
+10. Login Page (if available)
+Validate login with valid credentials.
+Validate error message for invalid credentials.
+Validate empty field login attempt.
+Validate logout functionality.
